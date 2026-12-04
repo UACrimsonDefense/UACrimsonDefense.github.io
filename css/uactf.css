@@ -105,6 +105,34 @@
     color: #ff5468;
 }
 
+.hero-text .uactf-reg {
+    color: #f2f2f2;
+    font-size: clamp(1.25rem, 3vw, 1.75rem);
+    font-weight: 600;
+    margin: 0 0 1.25rem;
+}
+
+.uactf-box .cta {
+    align-self: center;
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #f2f2f2;
+    text-decoration: none;
+    background: #a3202f;
+    border-radius: 999px;
+    padding: 0.85rem 2rem;
+    transition: background-color 0.2s ease;
+}
+
+.uactf-box .cta:hover {
+    background: #7e1824;
+}
+
+.uactf-box .cta:focus-visible {
+    outline: 2px solid #f2f2f2;
+    outline-offset: 3px;
+}
+
 .uactf-news,
 .uactf-guides {
     max-width: 900px;
